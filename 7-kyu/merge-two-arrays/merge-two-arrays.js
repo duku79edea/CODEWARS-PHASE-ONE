@@ -11,4 +11,3 @@ function mergeArrays(a, b) {
   }
   return results;
 }
-mergeArrays([1, 2, 3, 8], ['a', 'b', 'c', 'd', 'e'])
